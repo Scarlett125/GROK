@@ -318,9 +318,6 @@ if __name__ == '__main__':
     if epoch == args.fine_tune_alignment_epochs  + 1:
         valid(model, device, dataset, view, data_size, advbest_action_from_previous_round,dataname)
 
-
-        torch.save(state, './models/' + args.dataset  +'.pth')
-        print('Saving model...')
         print("successful:",dataname)
 
        
