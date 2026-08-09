@@ -6,3 +6,5 @@ If you find the code useful for your research, please consider citing
       year={2026},
       booktitle = {Proceedings of the Forty-third International Conference on Machine Learning}
 }
+
+xqxue22@m.fudan.edu.cn
